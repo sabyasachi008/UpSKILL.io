@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    /* 1. File Layout - UNCOMMENT THESE */
+    "rootDir": "./src",        // Where your TS files live
+    "outDir": "./dist",       // Where the compiled JS files will go
+
+    /* 2. Environment Settings */
+    "module": "NodeNext",      // Perfect for modern Node.js
+    "moduleResolution": "NodeNext",
+    "target": "ESNext",
+    
+    /* 3. Library and Types - IMPORTANT */
+    "lib": ["ESNext"], 
+    "types": ["node"],         // Tells TS you are in a Node environment
+
+    /* 4. Strictness (Keep these!) */
+    "strict": true,
+    "noUncheckedIndexedAccess": true, // Prevents errors when accessing arrays/objects
+    
+    /* 5. Clean up for Backend */
+    "jsx": "react-jsx",        // You can keep this, but it's only needed for Frontend (React)
+    "skipLibCheck": true,
+    "esModuleInterop": true    // Add this to help import Express easily
+  }
+}
